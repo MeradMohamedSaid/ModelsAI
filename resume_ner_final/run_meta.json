@@ -1,0 +1,33 @@
+{
+  "version": "v6_skillfix",
+  "base": "v6",
+  "changes_from_v6": {
+    "entities_removed": [
+      "Years of Experience",
+      "Graduation Year"
+    ],
+    "yoe_graduation_year": "regex-only at inference",
+    "skill_parsing": "section-aware (v8): Skills only accepted inside SKILLS section in new-DS",
+    "skill_synthetic_fmt4": "Languages:/Tools: sub-header format (ported from v8)",
+    "college_degree_parsing": "EDUCATION sub-parsed for College Name + Degree (no GradYear) \u2014 fixes College Name F1=0",
+    "EPOCHS": "10\u219215",
+    "PATIENCE": "2 (unchanged)"
+  },
+  "train": 1992,
+  "val": 44,
+  "test": 44,
+  "best_val_f1": 0.7529,
+  "test_f1": 0.7331,
+  "new_ds_pct": 40.2,
+  "real_derived_pct": 39.8,
+  "entity_f1s": {
+    "College Name": 0.0,
+    "Companies Worked At": 0.6708,
+    "Degree": 0.64,
+    "Designation": 0.7326,
+    "Email Address": 0.8333,
+    "Location": 0.8182,
+    "Name": 0.8627,
+    "Skills": 0.4828
+  }
+}
